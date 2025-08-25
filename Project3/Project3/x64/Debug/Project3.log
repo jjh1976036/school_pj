@@ -1,0 +1,5 @@
+﻿  소스.c
+C:\Users\user\source\repos\Project3\Project3\소스.c(1,1): warning C4005: '_CRT_SECURE_NO_WARNINGS': 매크로 재정의
+C:\Users\user\source\repos\Project3\Project3\소스.c : message : '_CRT_SECURE_NO_WARNINGS'의 이전 정의를 참조하십시오.
+C:\Users\user\source\repos\Project3\Project3\소스.c(363): warning C4715: 'command': 모든 제어 경로에서 값을 반환하지는 않습니다.
+  Project3.vcxproj -> C:\Users\user\source\repos\Project3\x64\Debug\Project3.exe
